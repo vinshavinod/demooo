@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 1500px; /* so we can scroll */
+    }
+
+    .box {
+      width: 150px;
+      height: 80px;
+      margin: 20px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* 1. static (default) */
+    .static {
+      background: teal;
+      position: static; /* default, no effect */
+    }
+
+    /* 2. relative */
+    .relative {
+      background: tomato;
+      position: relative;
+      left: 40px;   /* moves 40px right */
+      top: 10px;    /* moves 10px down */
+    }
+
+    /* 3. absolute */
+    .absolute {
+      background: purple;
+      position: absolute;
+      top: 20px;    /* relative to nearest positioned ancestor (or body) */
+      right: 20px;
+    }
+
+    /* 4. fixed */
+    .fixed {
+      background: green;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+    }
+
+    /* 5. sticky */
+    .sticky {
+      background: orange;
+      position: sticky;
+      top: 0; /* sticks when reaching top of page */
+    }
+
+    .section {
+      height: 300px;
+      border: 1px solid #ccc;
+      margin: 20px;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box static">Static</div>
+  <div class="box relative">Relative</div>
+  <div class="box absolute">Absolute</div>
+
+  <div class="section">
+    <div class="box sticky">Sticky</div>
+    Scroll this section down...
+  </div>
+
+  <div class="box fixed">Fixed</div>
+
+</body>
+</html>

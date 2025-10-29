@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grocery Bill</title>
+    <style>
+        table {
+            width: 60%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: green;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .heading {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .total {
+            font-weight: bold;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="heading">Grocery items Bill</h1>
+
+    <table>
+        <tr>
+            <th>Item Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Potatoes</td>
+            <td>51</td>
+            <td>$1.00</td>
+        </tr>
+        <tr>
+            <td>Nuts</td>
+            <td>20</td>
+            <td>$5</td>
+        </tr>
+        <tr>
+            <td>Onions</td>
+            <td>4</td>
+            <td>$3.00</td>
+        </tr>
+        <tr>
+            <td>Very long awkwardly named yet still delicious item here</td>
+            <td>4</td>
+            <td>$3.00</td>
+        </tr>
+        <tr>
+            <td>Carrots</td>
+            <td>2</td>
+            <td>$2.99</td>
+        </tr>
+        <tr>
+            <td colspan="2" class="total">Total price</td>
+            <td>$33.79</td>
+        </tr>
+    </table>
+
+</body>
+</html>

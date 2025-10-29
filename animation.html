@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            position: relative;
+          
+        }
+
+        #div1{
+            background-color: blueviolet;
+            /* animation-name: move;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation-iteration-count: 5;
+            animation-direction: reverse; */
+            /* animation-timing-function: ease; */
+
+            /* animation: move 3s; */
+        }
+        /* #div2{
+            background-color: blue;
+             animation-name: move;
+            animation-duration: 3s;
+
+        }
+         #div3{
+            background-color: green;
+             animation-name: move;
+            animation-duration: 3s;
+            
+        } */
+        @keyframes move{
+            0%{
+                left: 0px;
+                border-radius: 0px;
+            }
+            100%{
+                left: 300px;
+                border-radius: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+</body>
+</html>

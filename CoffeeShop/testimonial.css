@@ -1,0 +1,105 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #333;
+}
+
+.testimonial-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Heading and subtext */
+.heading {
+  font-size: 2.5rem;
+  color: #ff7b4f;
+  font-weight: 700;
+}
+
+.subtext {
+  color: #777;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* Testimonial Box */
+.testimonial-box {
+  position: relative;
+  background: #fff;
+  padding: 40px;
+  margin-bottom: 40px;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Add corner borders */
+.testimonial-box::before,
+.testimonial-box::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 2px solid #000;
+}
+
+.testimonial-box::before {
+  top: -10px;
+  left: -10px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.testimonial-box::after {
+  bottom: -10px;
+  right: -10px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Name and quote */
+.name {
+  color: #ff7b4f;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.quote {
+  font-size: 1.5rem;
+  margin-left: 5px;
+}
+
+/* Message */
+.message {
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Pagination Dots */
+.dots {
+  text-align: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: #ff7b4f;
+  width: 25px;
+  border-radius: 10px;
+}

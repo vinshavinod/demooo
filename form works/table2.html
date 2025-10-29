@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Layout</title>
+  <style>
+    table {
+      width: 80%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      text-align: center;
+      border: 2px solid black;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 6px;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+    .title {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .subtitle {
+      font-weight: bold;
+    }
+    td {
+  border-top: none;
+  border-bottom: none;
+  /* keep left and right if needed */
+}
+#border{
+    border: 1px solid black;
+}
+  </style>
+</head>
+<body>
+
+  <table>
+    <!-- Title Row -->
+    <tr>
+      <th colspan="4" class="title">TITLE</th>
+    </tr>
+
+    <!-- Subtitles -->
+    <tr>
+      <th colspan="2" class="subtitle">subtitle</th>
+      <th colspan="2" class="subtitle">subtitle</th>
+    </tr>
+
+    <!-- Items Rows -->
+    <tr>
+      <td>1 item</td>
+      <td>123</td>
+      <td>1 item</td>
+      <td>123</td>
+    </tr>
+    <tr>
+      <td>1 item</td>
+      <td>123</td>
+      <td>1 item</td>
+      <td>123</td>
+    </tr>
+    <tr>
+      <td>1 item</td>
+      <td>123</td>
+      <td>1 item</td>
+      <td>123</td>
+    </tr>
+
+    <!-- Sub-subtitles -->
+    <tr id="border">
+      <td colspan="2">sub subtitle</td>
+      <td colspan="2">sub subtitle</td>
+    </tr>
+  </table>
+
+</body>
+</html>
